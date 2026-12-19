@@ -34,7 +34,7 @@ Coming soon.
 
 Interactive IELTS Writing lessons and timed practice.
 
-[Try IELTS Writing Studio](https://ielts.learnerscare.com/)
+[Try IELTS Writing Studio](https://iftekharsadat.github.io/ielts-writing-studio/)
 
 ## LearnersCare Grammar
 
