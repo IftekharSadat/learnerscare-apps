@@ -8,7 +8,7 @@ All apps: https://learnerscare.com/apps/
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-ai-studio.jpg" alt="LearnersCare AI Studio logo" width="200">
 
-Turn lesson material into narrated, animated learning content.
+Turns your slide deck into a narrated video, with points appearing in step with the voice.
 
 Coming soon.
 
@@ -24,7 +24,7 @@ IELTS practice in the browser.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-ielts-studio-lms.jpg" alt="IELTS Studio LMS logo" width="200">
 
-IELTS Studio for institutes: subscriptions and white-label.
+IELTS Studio for institutes: classes, admissions and fee tools, and a school website with your name and logo.
 
 Coming soon.
 
@@ -40,7 +40,7 @@ Interactive IELTS Writing lessons and timed practice.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-grammar.jpg" alt="LearnersCare Grammar logo" width="200">
 
-English grammar with narrated explanations, exercises and speaking practice.
+A sample lesson on the present continuous with interactive explanations and exercises.
 
 Coming soon.
 
@@ -48,7 +48,7 @@ Coming soon.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-course-os.jpg" alt="CourseOS logo" width="200">
 
-A system for planning and running online courses.
+Early preview: free narrated lessons with quick checks, plus in-house tools for building interactive lessons.
 
 Coming soon.
 
@@ -56,7 +56,7 @@ Coming soon.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-marketing-hub.jpg" alt="Marketing Hub logo" width="200">
 
-Email marketing for small teams.
+Preview: lead forms, consent tracking, email campaigns and automation. Sending is simulated.
 
 Coming soon.
 
@@ -64,7 +64,7 @@ Coming soon.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-one-click-funnel.jpg" alt="One Click Funnel logo" width="200">
 
-Sales funnel builder.
+Turns a course outline into a draft sales funnel that you finish and publish on your own platform.
 
 Coming soon.
 
@@ -80,7 +80,7 @@ Coming soon.
 
 <img src="https://learnerscare.com/wp-content/uploads/2026/12/lc-app-growth-engine.jpg" alt="Growth Engine logo" width="200">
 
-SEO checks and one-click social posting.
+SEO and AI-search checks for your site, plus post drafts you can publish to the social accounts you connect.
 
 Coming soon.
 
